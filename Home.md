@@ -60,4 +60,4 @@ Example usage: `sm_voucher_cmds TESTVOUCHER "sm_beacon username"`
 <br>`sm_voucher_cmds FREECREDITS "sm_givecredits userid 50"`
 
 3. A voucher after usage player get VIP for 1 month ([tVip by Totenfluch](https://forums.alliedmods.net/showthread.php?t=292183))
-<br>Ingame video tutorial -> https://youtu.be/vP1KZrh_42o
+<br>Ingame video tutorial -> xxx
