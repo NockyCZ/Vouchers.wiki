@@ -28,7 +28,7 @@
 <br>`sm_voucher_add <code> "<translation_message>" <voucher_use_count> <voucher_lifetime>` - Create specific voucher with parameters
 <br>`sm_voucher_cmds <code> "<commands>"` - Add commands to voucher usage
 <br>`sm_voucher_del <code>` - Delete voucher
-<br>`sm_voucher_unblock <steamid>` - Unblocking the player from using the voucher command
+<br>`sm_voucher_unblock "<steamid>"` - Unblocking the player from using the voucher command
 
 #### Parameters
 - **code** - voucher/code
