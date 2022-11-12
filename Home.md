@@ -1,5 +1,5 @@
 ## Installation
-1. Download files https://i.imgur.com/nF5Jxvt.png
+1. Download files
 2. Upload **Vouchers.smx**, **vouchers.phrases.txt** and **vouchers_messages.phrases.txt**
 3. Add and configure custom messages in `vouchers_messages.phrases.txt`
 4. To `addons/sourcemod/configs/databases.cfg` you need to add:
@@ -60,4 +60,4 @@ Example usage: `sm_voucher_cmds TESTVOUCHER "sm_beacon username"`
 <br>`sm_voucher_cmds FREECREDITS "sm_givecredits userid 50"`
 
 3. A voucher after usage player get VIP for 1 month ([tVip by Totenfluch](https://forums.alliedmods.net/showthread.php?t=292183))
-<br>Ingame video tutorial -> xxx
+<br>Ingame video tutorial -> [xxx](https://youtu.be/vP1KZrh_42o)
